@@ -1,5 +1,7 @@
 # TaihuCasino
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 ## Overview / 项目概览
 
 TaihuCasino is now organized as a formal `React + Next.js` product line while still keeping a legacy static runtime layer during migration.
